@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+backend/.env
+frontend/.env
+
+# Local scripts & private submission drafts (never upload to GitHub)
+DEMO_SCRIPT.md
+DEVPOST_SUBMISSION.md
+*.bat
+*.ps1
+*.sh
+scripts/
+
+# Databases & caches
+*.db
+*.sqlite3
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtualenvs & Node builds
+.venv/
+backend/.venv/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
