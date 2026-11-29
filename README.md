@@ -1,6 +1,15 @@
 # ClaimGuard
 
 **Accountable Reimbursement & Expense Gatekeeper for Student Organizations**  
+**Track:** Community & Operations *(Paperwork People Avoid)*
+
+- **Live Demo:** https://claim-guard-five.vercel.app/
+- **Demo Video (3 min):** https://youtu.be/9i5rO0MRKLU
+- **Note for Reviewers:** The FastAPI backend runs on Render's free tier—please allow **~30–40 seconds** on the first load if the server is waking up. You can click **Reset Demo** in the top-right bar anytime to restore clean seeded balances.
+
+Student club treasurers handle dozens of messy WhatsApp messages, Hinglish receipts, and informal reimbursement requests every week—with zero standardized checks for role caps, duplicate claims, or policy violations. **ClaimGuard** turns unstructured expense claims into three strictly typed, auditable decisions backed by an immutable SQLite ledger and 1-click atomic rollback.
+
+**Accountable Reimbursement & Expense Gatekeeper for Student Organizations**  
 **Track:** Community & Operations
 
 Student club treasurers handle dozens of messy WhatsApp messages, Hinglish receipts, and informal reimbursement requests every week—with zero standardized checks for role caps, duplicate claims, or policy violations. **ClaimGuard** turns unstructured expense claims into three strictly typed, auditable decisions backed by an immutable SQLite ledger and 1-click atomic rollback.
@@ -146,3 +155,5 @@ Open `http://127.0.0.1:5173` (or `http://localhost:5173`).
 - `GET /api/ledger` — All `LedgerTransaction` and `AuditEvent` records
 - `POST /api/tests/run` (and `GET /api/tests/run`) — Run the 12 deterministic `pytest` cases live
 - `POST /api/demo/reset` — Wipe and re-seed the demo database cleanly
+
+
